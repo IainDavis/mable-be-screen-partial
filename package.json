@@ -1,0 +1,17 @@
+{
+  "name": "mable-challenge",
+  "private": true,
+  "packageManager": "yarn@4.9.1",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "yarn workspace web dev",
+    "build": "yarn workspaces foreach -ptA run build",
+    "test": "yarn workspaces foreach -ptA run test",
+    "test:watch": "yarn workspace web test:watch",
+    "storybook": "yarn workspace ui storybook",
+    "storybook:build": "yarn workspace ui storybook:build"
+  }
+}
